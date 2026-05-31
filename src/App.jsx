@@ -1,5 +1,21 @@
 import { useEffect, useMemo, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+// 👇 IMPORT ALL IMAGES
+import curtains from "./assets/curtains.png";
+import img44 from "./assets/44.png";
+import rr from "./assets/rr.png";
+import yy from "./assets/yy.png";
+import ttty from "./assets/ttyt.png";
+import tt from "./assets/tt.png";
+import sayegh from "./assets/sayegh.png";
+import printing from "./assets/printing.png";
+import aa from "./assets/aa.png";
+import prin from "./assets/prin.png";
+import prr from "./assets/prr.jpg";
+import gg from "./assets/gg.jpg";
+import ttr from "./assets/ttr.png";
+import ty from "./assets/ty.png";
+import yyr from "./assets/yyr.png";
 
 export default function App() {
   const [dark, setDark] = useState(true);
@@ -8,99 +24,98 @@ export default function App() {
 
   const [mouse, setMouse] = useState({ x: 0, y: 0 });
 
-  const projects = useMemo(() => [
-    {
-      title: "Curtains Chic Branding",
-      category: "Branding",
-      img: "src/assets/curtains.png",
-      desc: "Luxury identity system",
-    },
-    {
-      title: " Branding",
-      category: "Branding",
-      img: "src/assets/44.png",
-      desc: "Luxury identity system",
-    },
-     {
-      title: " Branding",
-      category: "Advertising",
-      img: "src/assets/rr.png",
-      desc: "Luxury identity system",
-    },
-     {
-      title: " Branding",
-      category: "Advertising",
-      img: "src/assets/yy.png",
-      desc: "Luxury identity system",
-    },
-    {
-      title: " Branding",
-      category: "Advertising",
-      img: "src/assets/ttyt.png",
-      desc: "Luxury identity system",
-    },
-    {
-      title: " Branding",
-      category: "Branding",
-      img: "src/assets/tt.png",
-      desc: "Luxury identity system",
-    },
-    {
-      title: "Supermarket Sayegh Branding",
-      category: "Branding",
-      img: "src/assets/sayegh.png",
-      desc: "Luxury identity system",
-    },
-    {
-      title: "NOX Packaging",
-      category: "Packaging",
-      img: "src/assets/printing.png",
-      desc: "Dark luxury packaging",
-    },
-     {
-      title: "NOX Packaging",
-      category: "Packaging",
-      img: "src/assets/aa.png",
-      desc: "Dark luxury packaging",
-    },
-    {
-      title: "NOX Packaging",
-      category: "Packaging",
-      img: "src/assets/prin.png",
-      desc: "Dark luxury packaging",
-    },
-     {
-      title: "NOX Packaging",
-      category: "Packaging",
-      img: "src/assets/prr.jpg",
-      desc: "Dark luxury packaging",
-    },
-     {
-      title: "NOX Packaging",
-      category: "Packaging",
-      img: "src/assets/gg.jpg",
-      desc: "Dark luxury packaging",
-    },
-    {
-      title: "AI Vision Concept",
-      category: "AI Concepts",
-      img: "src/assets/ttr.png",
-      desc: "Futuristic AI branding",
-    },
-     {
-      title: "AI Vision Concept",
-      category: "AI Concepts",
-      img: "src/assets/ty.png",
-      desc: "Futuristic AI branding",
-    },
-     {
-      title: "AI Vision Concept",
-      category: "AI Concepts",
-      img: "src/assets/yyr.png",
-      desc: "Futuristic AI branding",
-    },
-    
-  ], []);
+ const projects = useMemo(() => [
+  {
+    title: "Curtains Chic Branding",
+    category: "Branding",
+    img: curtains,
+    desc: "Luxury identity system",
+  },
+  {
+    title: "Branding Project",
+    category: "Branding",
+    img: img44,
+    desc: "Luxury identity system",
+  },
+  {
+    title: "Advertising Concept",
+    category: "Advertising",
+    img: rr,
+    desc: "Luxury identity system",
+  },
+  {
+    title: "Advertising Concept",
+    category: "Advertising",
+    img: yy,
+    desc: "Luxury identity system",
+  },
+  {
+    title: "Advertising Concept",
+    category: "Advertising",
+    img: ttty,
+    desc: "Luxury identity system",
+  },
+  {
+    title: "Branding Project",
+    category: "Branding",
+    img: tt,
+    desc: "Luxury identity system",
+  },
+  {
+    title: "Supermarket Sayegh Branding",
+    category: "Branding",
+    img: sayegh,
+    desc: "Luxury identity system",
+  },
+  {
+    title: "NOX Packaging",
+    category: "Packaging",
+    img: printing,
+    desc: "Dark luxury packaging",
+  },
+  {
+    title: "NOX Packaging",
+    category: "Packaging",
+    img: aa,
+    desc: "Dark luxury packaging",
+  },
+  {
+    title: "NOX Packaging",
+    category: "Packaging",
+    img: prin,
+    desc: "Dark luxury packaging",
+  },
+  {
+    title: "NOX Packaging",
+    category: "Packaging",
+    img: prr,
+    desc: "Dark luxury packaging",
+  },
+  {
+    title: "NOX Packaging",
+    category: "Packaging",
+    img: gg,
+    desc: "Dark luxury packaging",
+  },
+  {
+    title: "AI Vision Concept",
+    category: "AI Concepts",
+    img: ttr,
+    desc: "Futuristic AI branding",
+  },
+  {
+    title: "AI Vision Concept",
+    category: "AI Concepts",
+    img: ty,
+    desc: "Futuristic AI branding",
+  },
+  {
+    title: "AI Vision Concept",
+    category: "AI Concepts",
+    img: yyr,
+    desc: "Futuristic AI branding",
+  },
+], []);
 
   const filtered =
     filter === "All" ? projects : projects.filter(p => p.category === filter);
@@ -303,7 +318,7 @@ export default function App() {
           />
 
           <a
-            href="https://wa.me/96171601471"
+            href="https://wa.me/96171sssss"
             className="inline-block px-6 py-3 bg-green-500 text-black font-bold rounded-full hover:scale-105 transition"
           >
             WhatsApp Us
